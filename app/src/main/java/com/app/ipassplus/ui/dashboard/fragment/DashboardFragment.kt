@@ -53,12 +53,9 @@ class DashboardFragment : Fragment(), ScenariosListAdapter.OnClickListener {
 
     private val email = "rana@yopmail.com"
     private val password = "Rana@123#"
-    private val apptoken = "eyJhbGciOiJIUzI1NiJ9.cmFuYUB5b3BtYWlsLmNvbVJveWFsIFJhbmEgICBhZGIxZjhiNS03ZWRmLTQ0YTUtYmU0ZC1hM2IzNDhhYzJjZTk.VTf8L3pNtR2aqPSPFOlzqo8tjDgcpTBvh4AJRk0l7Ls"
+    private val apptoken = "eyJhbGciOiJIUzI1NiJ9.cmFuYUB5b3BtYWlsLmNvbVJveWFsIFJhbmEgICBmNzQzMGQyOC00YmQzLTQzYjQtOGY2MS1hNTZjNTBhNGFiMzM.2lYUThEBT8hi-myDEl1yZznHkVdvLAinxa6NW4AbEh4"
     //private val previousSessionId = ""
     private val previousSessionId = ""
-
-
-
 
 
 

@@ -65,7 +65,8 @@ dependencies {
  //   implementation("com.regula.documentreader.core:fullrfid:9.1.15221@aar")
 
 //    implementation("com.regula.documentreader.core:fullauthrfid:9.8.16639")
-     implementation("com.regula.documentreader.core:fullauthrfid:9.10.17082")
+//    implementation("com.regula.documentreader.core:fullauthrfid:9.10.17082")
+    implementation("com.regula.documentreader.core:fullauthrfid:9.12.17318@aar")
  //   implementation("com.regula.documentreader.core:fullauthrfid:9.3.15487@aar")
 
 //    val kotlin_version= "1.9.22"

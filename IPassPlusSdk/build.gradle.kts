@@ -88,7 +88,11 @@ dependencies {
 //        isTransitive = true
 //    }
 
-    implementation("com.regula.documentreader:api:9.10.13800@aar") {
+//    implementation("com.regula.documentreader:api:9.10.13800@aar") {
+//        isTransitive = true
+//    }
+
+    implementation("com.regula.documentreader:api:9.12.14039@aar") {
         isTransitive = true
     }
 
@@ -135,7 +139,7 @@ project.afterEvaluate {
                 groupId = "com.sdk.ipassplussdk"
 
                 artifactId = "iPass2.0NativeAndroidSDK"
-                version = "2.25"
+                version = "2.26"
             }
         }
     }
